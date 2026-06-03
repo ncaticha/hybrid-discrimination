@@ -1,0 +1,24 @@
+[experiment]
+name = "embedding-smoke"
+output_dir = "../output/embedding_smoke"
+
+[embedding]
+provider = "openai"
+model = "text-embedding-3-small"
+cache_path = "../output/embedding_smoke/embeddings.sqlite"
+
+[projection]
+target_dim = 10
+method = "random_gaussian"
+seed = 20250603
+normalize = true
+
+[issues]
+records = [
+  { issue_id = "institutional_trust", text = "Public institutions should prioritize long-term social trust over short-term popularity.", category = "civic", source = "embedding-smoke-v1" },
+  { issue_id = "shared_infrastructure", text = "Communities should coordinate on shared infrastructure projects even when local preferences differ.", category = "cooperation", source = "embedding-smoke-v1" },
+  { issue_id = "public_deliberation", text = "Citizens should deliberate carefully before changing public rules that affect everyone.", category = "governance", source = "embedding-smoke-v1" },
+  { issue_id = "expert_advice", text = "Expert advice should inform public decisions while remaining open to transparent challenge.", category = "institutions", source = "embedding-smoke-v1" },
+  { issue_id = "resource_allocation", text = "Shared resources should be allocated by procedures that people can understand and audit.", category = "fair_process", source = "embedding-smoke-v1" },
+  { issue_id = "community_responsibility", text = "People benefit when communities balance individual initiative with mutual responsibility.", category = "social_cooperation", source = "embedding-smoke-v1" },
+]
